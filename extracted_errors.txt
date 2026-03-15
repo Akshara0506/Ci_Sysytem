@@ -1,0 +1,154 @@
+================
+2026-03-14 23:55:54 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-14 23:56:09 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-14 23:56:16 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-14 23:56:16 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-14 23:56:16 | API | INFO | [SUCCESS] B2B & B2C endpoints registered
+================
+2026-03-14 23:56:09 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-14 23:56:16 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-14 23:56:16 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-14 23:56:16 | API | INFO | [SUCCESS] B2B & B2C endpoints registered
+2026-03-14 23:56:24 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+================
+2026-03-14 23:56:24 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-14 23:57:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:06:25 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-15 00:06:25 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-15 00:06:25 | API | INFO | [SUCCESS] B2B & B2C endpoints registered
+================
+2026-03-14 23:57:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:06:25 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-15 00:06:25 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-15 00:06:25 | API | INFO | [SUCCESS] B2B & B2C endpoints registered
+2026-03-15 00:06:56 | API | INFO | GET /api/products/ called with skip=0, limit=50
+2026-03-15 00:07:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+================
+2026-03-15 00:07:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:08:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:09:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+================
+2026-03-15 00:08:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:09:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:10:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+================
+2026-03-15 00:09:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:10:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:11:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+================
+2026-03-15 00:10:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:11:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:12:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+================
+2026-03-15 00:11:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:12:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:13:16 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-15 00:13:16 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-15 00:13:16 | API | INFO | [SUCCESS] B2B & B2C endpoints registered
+================
+2026-03-15 00:12:06 | API | ERROR | Database Error: (sqlite3.OperationalError) no such column: notifications.expires_at
+[SQL: SELECT notifications.id AS notifications_id, notifications.product_id AS notifications_product_id, notifications.notification_type AS notifications_notification_type, notifications.severity AS notifications_severity, notifications.title AS notifications_title, notifications.message AS notifications_message, notifications.is_read AS notifications_is_read, notifications.created_at AS notifications_created_at, notifications.expires_at AS notifications_expires_at 
+FROM notifications ORDER BY notifications.created_at DESC
+ LIMIT ? OFFSET ?]
+[parameters: (30, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-03-15 00:13:16 | API | INFO | [STARTUP] Competitive Intelligence API v3.0.0 initializing...
+2026-03-15 00:13:16 | API | INFO | [CONFIG] Environment: development | Debug: True
+2026-03-15 00:13:16 | API | INFO | [SUCCESS] B2B & B2C endpoints registered

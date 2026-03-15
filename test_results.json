@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Health Check",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/health (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/health",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:32.782724"
+  },
+  {
+    "name": "Status Endpoint",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:36.830422"
+  },
+  {
+    "name": "List All Products",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/products/ (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/products/",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:40.881251"
+  },
+  {
+    "name": "List Products (Paginated)",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/products/?skip=0&limit=5 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/products/?skip=0&limit=5",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:44.950015"
+  },
+  {
+    "name": "Dashboard Analysis",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/dashboard/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/dashboard/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:49.054017"
+  },
+  {
+    "name": "Trends Analysis",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/trends/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/trends/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:53.115099"
+  },
+  {
+    "name": "Alerts",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/alerts/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/alerts/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:02:57.173004"
+  },
+  {
+    "name": "Recommendations",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/recommendations/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/recommendations/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:01.244340"
+  },
+  {
+    "name": "Competitor Analysis",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/analyze-competitor/ (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/analyze-competitor/",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:03:05.298395"
+  },
+  {
+    "name": "Product Intelligence",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/intelligence/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/intelligence/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:09.332158"
+  },
+  {
+    "name": "Feature Sentiment",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/feature-sentiment/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/feature-sentiment/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:13.415075"
+  },
+  {
+    "name": "Predict Trends",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/predict/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/predict/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:17.481777"
+  },
+  {
+    "name": "Generate Report",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/report/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/report/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:21.597122"
+  },
+  {
+    "name": "Agent Run",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/agent/run (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/agent/run",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:03:25.653469"
+  },
+  {
+    "name": "Reasoning Evaluate",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/reasoning/evaluate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/reasoning/evaluate",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:03:29.732455"
+  },
+  {
+    "name": "Reasoning Priorities",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/reasoning/priorities (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/reasoning/priorities",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:33.782243"
+  },
+  {
+    "name": "Compare Products",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/compare/1/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/compare/1/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:37.849129"
+  },
+  {
+    "name": "Personas",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/personas/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/personas/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:41.922961"
+  },
+  {
+    "name": "Product Matching",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/products/match (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/products/match",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:03:45.997626"
+  },
+  {
+    "name": "Find Duplicates",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/products/1/duplicates (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/products/1/duplicates",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:50.073357"
+  },
+  {
+    "name": "Compare Prices",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/compare-prices/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/compare-prices/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:54.126929"
+  },
+  {
+    "name": "Best Deals",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/best-deals (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/best-deals",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:03:58.196872"
+  },
+  {
+    "name": "Price Drops",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/price-drops (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/price-drops",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:02.264636"
+  },
+  {
+    "name": "Platform Comparison",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/platform-comparison (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/platform-comparison",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:06.331978"
+  },
+  {
+    "name": "Better Alternatives",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/deals/better-alternatives/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/deals/better-alternatives/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:10.392240"
+  },
+  {
+    "name": "Top Deals",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/deals/top-deals (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/deals/top-deals",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:14.464453"
+  },
+  {
+    "name": "Pricing Strategy",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/pricing-strategy/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/pricing-strategy/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:18.531495"
+  },
+  {
+    "name": "All Pricing Strategies",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/pricing-strategies (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/pricing-strategies",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:22.596122"
+  },
+  {
+    "name": "Price History",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/price-history/1 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/price-history/1",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:26.671461"
+  },
+  {
+    "name": "Get Notifications",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/notifications/ (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/notifications/",
+    "method": "GET",
+    "timestamp": "2026-03-15T05:04:30.745853"
+  },
+  {
+    "name": "Dismiss All Notifications",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/notifications/dismiss-all (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/notifications/dismiss-all",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:04:34.834569"
+  },
+  {
+    "name": "Ingest Data",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/ingest/ (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/ingest/",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:04:38.886333"
+  },
+  {
+    "name": "Scrape Data",
+    "status": "FAIL",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/scrape/ (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "url": "http://localhost:8000/api/scrape/",
+    "method": "POST",
+    "timestamp": "2026-03-15T05:04:42.953028"
+  }
+]

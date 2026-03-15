@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CI Intelligence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-title">
+        <span class="logo-icon">🧠</span>
+        <h1>CI Engine</h1>
+      </div>
+      <span class="badge" id="sourceLabel">—</span>
+    </header>
+
+    <!-- Loading State -->
+    <div id="loading" class="state-panel">
+      <div class="pulse-ring"></div>
+      <p>Scanning page for products...</p>
+    </div>
+
+    <!-- No Product State -->
+    <div id="noProduct" class="state-panel hidden">
+      <div class="empty-icon">🔍</div>
+      <p>No product detected on this page.</p>
+      <small>Try visiting an Amazon, Flipkart, or e-commerce product page.</small>
+    </div>
+
+    <!-- Product Found -->
+    <div id="productPanel" class="hidden">
+      <!-- Product Card -->
+      <div class="product-card">
+        <img id="prodImage" src="" alt="" class="prod-img">
+        <div class="prod-info">
+          <h2 id="prodTitle">—</h2>
+          <div class="prod-meta">
+            <span class="price-tag" id="prodPrice">—</span>
+            <span class="rating-tag" id="prodRating">—</span>
+          </div>
+          <span class="brand-tag" id="prodBrand"></span>
+        </div>
+      </div>
+
+      <!-- Market Opportunity Score -->
+      <div class="opp-score-panel" id="oppScorePanel" style="display:none; align-items:center; gap:12px; margin-bottom:12px; padding:12px; background:rgba(236,72,153,0.1); border-left:3px solid #ec4899; border-radius:8px;">
+        <div style="font-size:24px; font-weight:800; color:#ec4899;" id="popupOppScore">0</div>
+        <div>
+          <div style="font-size:11px; font-weight:700; text-transform:uppercase; color:#ec4899; margin-bottom:2px;">Market Opportunity</div>
+          <div style="font-size:11px; color:var(--text);" id="popupOppText">Analyzing landscape...</div>
+        </div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="kpi-row">
+        <div class="kpi"><span class="kpi-val" id="kpiReviews">0</span><span class="kpi-lbl">Reviews</span></div>
+        <div class="kpi good"><span class="kpi-val" id="kpiPos">0%</span><span class="kpi-lbl">Positive</span></div>
+        <div class="kpi bad"><span class="kpi-val" id="kpiNeg">0%</span><span class="kpi-lbl">Negative</span></div>
+      </div>
+
+      <!-- Tab Bar -->
+      <div class="tab-bar">
+        <button class="tab active" data-tab="insights">Insights</button>
+        <button class="tab" data-tab="complaints">Complaints</button>
+        <button class="tab" data-tab="personas">Personas</button>
+      </div>
+
+      <!-- Tab: Insights -->
+      <div id="panel-insights" class="tab-panel active">
+        <div id="insightsList" class="card-list"></div>
+      </div>
+
+      <!-- Tab: Complaints -->
+      <div id="panel-complaints" class="tab-panel">
+        <div id="complaintsList" class="card-list"></div>
+      </div>
+
+      <!-- Tab: Personas -->
+      <div id="panel-personas" class="tab-panel">
+        <div id="personasList" class="card-list"></div>
+      </div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <button id="btnAnalyze" class="btn primary">
+          <i class="fa-solid fa-satellite-dish"></i> Track & Analyze
+        </button>
+        <button id="btnCompare" class="btn secondary" style="margin-top: 8px; width: 100%; justify-content: center; background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(59, 130, 246, 0.4);">
+          <i class="fa-solid fa-code-compare"></i> Cross-Platform Compare
+        </button>
+        <button id="btnDashboard" class="btn-secondary">📊 Dashboard</button>
+        <button id="btnReport" class="btn-secondary" style="display:none;">📄 Report</button>
+      </div>
+      <div id="actionStatus" class="action-status"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

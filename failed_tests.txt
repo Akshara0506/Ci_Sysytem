@@ -1,0 +1,11 @@
+Dashboard Analysis [GET http://localhost:8000/api/dashboard/1]: WARN 500 - Failed to generate dashboard
+Alerts [GET http://localhost:8000/api/alerts/1]: WARN 500 - An error occurred while processing your request
+Recommendations [GET http://localhost:8000/api/recommendations/1]: WARN 500 - An error occurred while processing your request
+Competitor Analysis [POST http://localhost:8000/api/analyze-competitor/]: WARN 500 - An error occurred while processing your request
+Agent Run [POST http://localhost:8000/api/agent/run]: WARN 500 - Failed to run agent
+Reasoning Priorities [GET http://localhost:8000/api/reasoning/priorities]: WARN 500 - Failed to fetch priorities
+Pricing Strategy [GET http://localhost:8000/api/pricing-strategy/1]: WARN 500 - Strategy generation failed
+All Pricing Strategies [GET http://localhost:8000/api/pricing-strategies]: WARN 500 - Failed to get strategies
+Get Notifications [GET http://localhost:8000/api/notifications/]: WARN 500 - An error occurred while processing your request
+Ingest Data [POST http://localhost:8000/api/ingest/]: WARN 422 - Validation error
+Scrape Data [POST http://localhost:8000/api/scrape/]: WARN 422 - Validation error

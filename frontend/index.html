@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CI Intelligence Engine — Advanced Analytics</title>
+    <meta name="description" content="AI-powered competitive intelligence platform for real-time e-commerce market monitoring, analysis, and strategic recommendations.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar glass-panel">
+        <div class="logo"><i class="fa-solid fa-brain"></i><h2>CI Engine</h2><span class="version-tag">v3.0</span></div>
+
+        <div class="control-section">
+            <h3><i class="fa-solid fa-magnifying-glass"></i> Track Product</h3>
+            <input type="text" id="productUrlInput" placeholder="Amazon / Flipkart URL...">
+            <button id="btnScan" class="btn-primary" onclick="startScrape()"><i class="fa-solid fa-satellite-dish"></i> Scan & Analyze</button>
+            <div id="scrapeStatus" class="status-msg"></div>
+        </div>
+
+        <div class="control-section">
+            <h3><i class="fa-solid fa-robot"></i> AI Orchestrator</h3>
+            <button class="btn-secondary" onclick="runAgent()"><i class="fa-solid fa-wand-magic-sparkles"></i> Run Deep Analysis</button>
+            <div id="agentStatus" class="status-msg"></div>
+        </div>
+
+        <div class="control-section">
+            <h3><i class="fa-solid fa-rocket"></i> Product Launch</h3>
+            <input type="text" id="launchKeywords" placeholder="e.g. wireless earbuds bluetooth">
+            <button id="btnLaunch" class="btn-launch" onclick="launchStrategy()"><i class="fa-solid fa-lightbulb"></i> Get Strategy</button>
+            <div id="launchStatus" class="status-msg"></div>
+        </div>
+
+        <div class="control-section">
+            <h3><i class="fa-solid fa-tower-broadcast"></i> Auto-Monitor</h3>
+            <div class="monitor-controls">
+                <select id="monitorInterval">
+                    <option value="5">Every 5 min</option>
+                    <option value="15">Every 15 min</option>
+                    <option value="30" selected>Every 30 min</option>
+                    <option value="60">Every 60 min</option>
+                </select>
+                <div class="monitor-buttons">
+                    <button id="btnMonitorStart" class="btn-monitor start" onclick="toggleMonitor(true)"><i class="fa-solid fa-play"></i> Start</button>
+                    <button id="btnMonitorStop" class="btn-monitor stop" onclick="toggleMonitor(false)" disabled><i class="fa-solid fa-stop"></i> Stop</button>
+                </div>
+            </div>
+            <div id="monitorStatus" class="status-msg"></div>
+        </div>
+
+        <!-- Notification Bell -->
+        <div class="control-section notif-section">
+            <h3 id="notifBellToggle" class="notif-bell-header" onclick="toggleNotifPanel()">
+                <i class="fa-solid fa-bell"></i> Notifications
+                <span id="notifBadge" class="notif-badge hidden">0</span>
+            </h3>
+            <div id="notifPanel" class="notif-panel hidden">
+                <div class="notif-panel-header">
+                    <span>Recent Activity</span>
+                    <button class="btn-dismiss-all" onclick="dismissAllNotifs()">Clear All</button>
+                </div>
+                <div id="notifList" class="notif-list">
+                    <p class="text-muted">No notifications yet.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="system-health">
+            <h3><i class="fa-solid fa-heart-pulse"></i> System Health</h3>
+            <ul>
+                <li><span class="dot green"></span> Products: <b id="h-products">-</b></li>
+                <li><span class="dot blue"></span> Reviews: <b id="h-reviews">-</b></li>
+                <li><span class="dot purple"></span> Insights: <b id="h-insights">-</b></li>
+                <li><span class="dot red"></span> Alerts: <b id="h-alerts">-</b></li>
+                <li><span class="dot cyan"></span> Monitor: <b id="h-monitor">OFF</b></li>
+            </ul>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="sse-indicator" id="sseIndicator"><span class="dot green pulse"></span> Live Connected</div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="hero-header glass-panel">
+            <div class="hero-particles" id="heroParticles"></div>
+            <h1>Competitive Intelligence Engine</h1>
+            <p>AI-powered market monitoring • Real-time notifications • Feature-level analysis • Strategic recommendations • Predictive forecasting</p>
+            <div class="header-glow"></div>
+        </header>
+
+        <div class="selector-bar glass-panel">
+            <label for="productSelect">Target Product:</label>
+            <select id="productSelect" onchange="loadDashboard()">
+                <option value="">Select a product to analyze...</option>
+            </select>
+            <button onclick="loadDashboard()" class="btn-icon" title="Refresh"><i class="fa-solid fa-rotate-right"></i></button>
+        </div>
+
+        <div id="mainLoader" class="loader-container"><div class="spinner"></div><p>Analyzing intelligence data...</p></div>
+
+        <div id="dashboardBody" class="dashboard-body hidden">
+            <!-- Opportunity Score Banner -->
+            <div class="opp-banner glass-panel" id="oppBanner">
+                <div class="opp-score-ring" id="oppScoreRing"><span id="oppScoreVal">0</span></div>
+                <div class="opp-text">
+                    <h2>Market Opportunity Score</h2>
+                    <p id="oppSummary">Analyzing competitive landscape...</p>
+                </div>
+            </div>
+
+            <!-- KPIs -->
+            <div class="kpi-grid">
+                <div class="kpi-card"><div class="kpi-icon"><i class="fa-solid fa-tag"></i></div><div class="kpi-value" id="kpi-price">-</div><div class="kpi-label">Price</div></div>
+                <div class="kpi-card"><div class="kpi-icon"><i class="fa-solid fa-star"></i></div><div class="kpi-value" id="kpi-rating">-</div><div class="kpi-label">Rating</div></div>
+                <div class="kpi-card"><div class="kpi-icon"><i class="fa-solid fa-comments"></i></div><div class="kpi-value" id="kpi-reviews">-</div><div class="kpi-label">Reviews</div></div>
+                <div class="kpi-card"><div class="kpi-icon"><i class="fa-solid fa-crosshairs"></i></div><div class="kpi-value" id="kpi-weaknesses">-</div><div class="kpi-label">Weaknesses</div></div>
+                <div class="kpi-card"><div class="kpi-icon"><i class="fa-solid fa-rocket"></i></div><div class="kpi-value" id="kpi-opps">-</div><div class="kpi-label">Opportunities</div></div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs-container glass-panel">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="switchTab('tab-intelligence')"><i class="fa-solid fa-brain"></i> Intelligence</button>
+                    <button class="tab-btn" onclick="switchTab('tab-features')"><i class="fa-solid fa-th-large"></i> Feature Heatmap</button>
+                    <button class="tab-btn" onclick="switchTab('tab-voice')"><i class="fa-solid fa-comment-dots"></i> Customer Voice</button>
+                    <button class="tab-btn" onclick="switchTab('tab-predictions')"><i class="fa-solid fa-chart-line"></i> Predictions</button>
+                    <button class="tab-btn" onclick="switchTab('tab-strategy')"><i class="fa-solid fa-chess-queen"></i> Strategies</button>
+                    <button class="tab-btn" onclick="switchTab('tab-launch')"><i class="fa-solid fa-rocket"></i> Launch Strategy</button>
+                    <button class="tab-btn" onclick="switchTab('tab-compare')"><i class="fa-solid fa-code-compare"></i> Cross-Platform Comparison</button>
+                    <button class="tab-btn" onclick="switchTab('tab-report')"><i class="fa-solid fa-file-lines"></i> Report</button>
+                </div>
+                <div class="tab-content-area">
+                    <!-- Launch Strategy Tab -->
+                    <div id="tab-launch" class="tab-content">
+                        <div id="launchLoader" class="hidden"><div class="spinner"></div><p>Analyzing market and generating launch strategy...</p></div>
+                        <div id="launchEmpty" class="launch-empty-state">
+                            <div class="launch-empty-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <h3>Product Launch Strategy</h3>
+                            <p>Enter keywords in the sidebar and click <strong>"Get Strategy"</strong> to generate AI-powered strategic recommendations for your new product launch.</p>
+                        </div>
+                        <div id="launchResults" class="hidden">
+                            <div class="launch-score-banner glass-panel" id="launchScoreBanner">
+                                <div class="launch-score-ring" id="launchScoreRing"><span id="launchScoreVal">0</span></div>
+                                <div class="launch-score-text">
+                                    <h2>Launch Readiness Score</h2>
+                                    <p id="launchSummary">Analyzing market conditions...</p>
+                                </div>
+                            </div>
+                            <div class="launch-meta glass-panel" id="launchMeta"></div>
+                            <div id="launchGrid" class="launch-grid"></div>
+                        </div>
+                    </div>
+
+                    <!-- Comparison Tab (NEW) -->
+                    <div id="tab-compare" class="tab-content">
+                        <div class="compare-controls mb-4">
+                            <label for="compareTarget">Compare with:</label>
+                            <select id="compareTarget" onchange="runComparison()">
+                                <option value="">Select a competitor...</option>
+                            </select>
+                            <button class="btn-generate-competitor" onclick="generateCompetitor()"><i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Generate Rival</button>
+                        </div>
+                        <div id="compareLoader" class="hidden"><div class="spinner"></div><p>Calculating cross-platform differences...</p></div>
+                        <div id="compareBody" class="hidden">
+                            <div class="grid-2">
+                                <div id="compare-hero-a" class="compare-card"></div>
+                                <div id="compare-hero-b" class="compare-card"></div>
+                            </div>
+                            <div class="chart-box full-width mt-4"><h3>Sentiment Benchmarking</h3><div id="chart-compare-sentiment"></div></div>
+                            <div class="chart-box full-width mt-4"><h3>Price Competitive Index</h3><div id="chart-compare-price"></div></div>
+                            <div class="grid-2 mt-4">
+                                <div class="card glass-panel"><h3>Platform Gaps (Our Product)</h3><div id="gaps-a" class="card-list"></div></div>
+                                <div class="card glass-panel"><h3>Platform Gaps (Competitor)</h3><div id="gaps-b" class="card-list"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Intelligence Tab -->
+                    <div id="tab-intelligence" class="tab-content active">
+                        <div class="grid-2">
+                            <div><h3>🎯 Competitor Weaknesses</h3><div id="weaknessList" class="card-list"></div></div>
+                            <div><h3>🚀 Market Opportunities</h3><div id="oppList" class="card-list"></div></div>
+                        </div>
+                        <h3 class="mt-4">🔍 Feature Gap Analysis</h3>
+                        <div class="chart-box"><div id="chart-gaps"></div></div>
+                    </div>
+
+                    <!-- Feature Heatmap Tab -->
+                    <div id="tab-features" class="tab-content">
+                        <div class="chart-box full-width"><h3>Feature-Level Sentiment Heatmap</h3><div id="chart-feature-heatmap"></div></div>
+                        <div class="grid-2 mt-4">
+                            <div class="chart-box"><h3>Feature Radar</h3><div id="chart-feature-radar"></div></div>
+                            <div class="chart-box"><h3>Sentiment Distribution</h3><div id="chart-sentiment-donut"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Customer Voice Tab -->
+                    <div id="tab-voice" class="tab-content">
+                        <div class="grid-2">
+                            <div class="chart-box"><h3>Emotional Drivers</h3><div id="chart-emotions"></div></div>
+                            <div class="chart-box"><h3>Purchase Motivations</h3><div id="chart-motivations"></div></div>
+                        </div>
+                        <h3 class="mt-4">💬 Voice Insights</h3>
+                        <div id="voiceInsights" class="grid-3"></div>
+                    </div>
+
+                    <!-- Predictions Tab -->
+                    <div id="tab-predictions" class="tab-content">
+                        <div class="chart-box full-width mb-4"><h3>Rating Forecast</h3><div id="chart-pred-rating"></div></div>
+                        <div class="grid-2">
+                            <div class="chart-box"><h3>Sentiment Forecast</h3><div id="chart-pred-sentiment"></div></div>
+                            <div class="chart-box"><h3>Price Forecast</h3><div id="chart-pred-price"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Strategies Tab -->
+                    <div id="tab-strategy" class="tab-content">
+                        <div id="strategyList" class="strategy-grid"></div>
+                    </div>
+
+                    <!-- Report Tab -->
+                    <div id="tab-report" class="tab-content">
+                        <div class="report-actions mb-4">
+                            <button class="btn-primary" onclick="generateReport()"><i class="fa-solid fa-wand-magic-sparkles"></i> Generate Full Report</button>
+                            <button class="btn-secondary" onclick="downloadReport()"><i class="fa-solid fa-download"></i> Download .md</button>
+                        </div>
+                        <div id="reportContainer" class="report-box glass-panel"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- Toast Notification Container -->
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>
