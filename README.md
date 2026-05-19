@@ -1,4 +1,4 @@
-# 🚀 E-Commerce Intelligence Platform - Complete B2B & B2C Solution
+# 🚀MARKETSENTINAL AI:E-Commerce Intelligence Platform With Complete B2B & B2C Solution
 
 An enterprise-grade AI platform that combines **competitive intelligence**, **cross-platform price comparison**, **deal discovery**, and **pricing optimization** for e-commerce sellers and consumers.
 
